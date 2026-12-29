@@ -1,0 +1,17 @@
+{
+  "schema": "gpu-unlock.mma-issue-rate.v1",
+  "captured_utc": "2026-12-29T10:57:54Z",
+  "device": "NVIDIA GeForce RTX 5080",
+  "compute_capability": "12.0",
+  "sm_count": 84,
+  "driver_cuda_api": 13050,
+  "runtime_cuda": 13050,
+  "probe": {"warps": 8, "accumulators_per_warp": 8, "steps": 256, "rounds": 64, "trials": 63, "flop_per_mma": 4096.0000, "total_flops_per_trial": 4294967296.0000},
+  "results": {
+    "fp16_acc_fp16": {"flop_per_sm_clk_median": 1014.9772, "min": 834.6389, "max": 1014.9925},
+    "fp16_acc_fp32": {"flop_per_sm_clk_median": 511.1654, "min": 478.8965, "max": 511.7454},
+    "bf16_acc_fp32": {"flop_per_sm_clk_median": 511.2378, "min": 426.2087, "max": 511.7454}
+  },
+  "ratios": {"fp16_acc_fp32_vs_fp16": 0.5036, "bf16_acc_fp32_vs_fp16": 0.5037},
+  "validation": {"expected_check": 2147483648.0000, "observed_check": [2147483648.0000, 2147483648.0000, 2147483648.0000]}
+}
